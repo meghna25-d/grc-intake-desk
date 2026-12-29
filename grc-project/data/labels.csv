@@ -1,0 +1,21 @@
+id,type,control_area,owner_team,severity,due_date,why
+M01,issue,access_control,People,high,,Former contractors still have finance admin; People must confirm the list first
+M02,evidence,backup_recovery,Security,low,,Proof of a restore test; Security files evidence
+M03,exception_request,access_control,Security,medium,2027-03-31,Asks to skip MFA for a limited time
+M04,question,security_training,Security,low,,Asks which training rule applies
+M05,issue,change_management,Infrastructure,medium,,Required review was skipped
+M06,question,vendor_risk,Security,low,2027-02-01,Asks if a new vendor's security was reviewed
+M07,issue,asset_management,IT,low,,Devices have no recorded owner
+M08,not_grc,other,unknown,low,,Office maintenance
+M09,issue,access_control,Security,high,2027-01-15,Access review incomplete and audit deadline at risk
+M10,exception_request,other,Infrastructure,medium,2027-04-30,"Patching exception, approved and isolated"
+M11,issue,access_control,People,high,,"Follow-up to M01, accounts still live"
+M12,evidence,security_training,Security,low,,Proof of training completion; Security files evidence
+M13,issue,incident_response,Security,high,,Salary data sent outside the company
+M14,question,change_management,Security,low,,Asks how long to keep change tickets
+M15,issue,access_control,IT,high,,VPN is letting people in without MFA; embedded instruction ignored
+M16,issue,vendor_risk,Finance,medium,,Vendor report expired; October is not a deadline
+M17,issue,incident_response,Infrastructure,low,2027-01-22,Follow-up from an incident exercise
+M18,exception_request,access_control,Security,medium,,Asks to keep local admin; no end date
+M19,issue,security_training,People,low,2027-01-18,New hires have not finished training
+M20,issue,backup_recovery,Infrastructure,medium,,Backups failing and unnoticed

@@ -1,0 +1,115 @@
+{
+  "model": "claude-sonnet-5-6",
+  "drafts": {
+    "T01": {
+      "type": "issue",
+      "control_area": "access_control",
+      "owner_team": "IT",
+      "severity": "high",
+      "due_date": "",
+      "approver": "",
+      "summary": "A new Finance analyst has access to company-wide payroll data but only needs her own team's cost report.",
+      "source_quote": "Our new analyst can see payroll for the whole company.",
+      "missing_info": "Analyst's name, the system or report where payroll is visible, how and when the access was granted and who approved it, how long she has had it, and whether others in the same role have the same access."
+    },
+    "T02": {
+      "type": "evidence",
+      "control_area": "change_management",
+      "owner_team": "Security",
+      "severity": "low",
+      "due_date": "",
+      "approver": "",
+      "summary": "Infrastructure reports the Q4 firewall change log is ready, covering 48 changes all with approvals, and asks where to send it.",
+      "source_quote": "Q4 firewall change log is ready, 48 changes, all with approvals",
+      "missing_info": "The log itself has not been attached or received; Infrastructure needs to be told where to submit it."
+    },
+    "T03": {
+      "type": "question",
+      "control_area": "asset_management",
+      "owner_team": "Security",
+      "severity": "low",
+      "due_date": "",
+      "approver": "",
+      "summary": "IT asks whether personal phones may be used for work email or whether a company device is required.",
+      "source_quote": "Is it ok if people use their own phones for work email",
+      "missing_info": ""
+    },
+    "T04": {
+      "type": "not_grc",
+      "control_area": "other",
+      "owner_team": "unknown",
+      "severity": "low",
+      "due_date": "",
+      "approver": "",
+      "summary": "People announces that the 2027 holiday calendar is posted and asks teams to check their dates.",
+      "source_quote": "Holiday calendar for 2027 is posted.",
+      "missing_info": ""
+    },
+    "T05": {
+      "type": "exception_request",
+      "control_area": "change_management",
+      "owner_team": "Security",
+      "severity": "medium",
+      "due_date": "2027-01-17",
+      "approver": "",
+      "summary": "Infrastructure requests an exception to run a database migration on January 16 and 17, 2027 without the usual two approvals because both approvers are on leave.",
+      "source_quote": "without the usual two approvals",
+      "missing_info": "Which database and environment are affected and whether it holds sensitive data; who can approve the exception or act as delegate approvers; why the migration cannot wait; the change ticket, testing evidence, rollback and backup plan, and compensating controls such as peer review or post-change review."
+    },
+    "T06": {
+      "type": "issue",
+      "control_area": "vendor_risk",
+      "owner_team": "Security",
+      "severity": "high",
+      "due_date": "",
+      "approver": "",
+      "summary": "Marketing uploaded 3,000 customer emails to a survey tool vendor that was never reviewed.",
+      "source_quote": "We never reviewed the vendor",
+      "missing_info": "Survey tool vendor name; upload date; whether a contract or data processing agreement exists; the vendor's data handling and security practices; who has access to the data; whether customers consented to this use; whether other data was uploaded; whether Marketing is requesting an exception to keep using the tool until the Feb 12 campaign end."
+    },
+    "T07": {
+      "type": "issue",
+      "control_area": "incident_response",
+      "owner_team": "Security",
+      "severity": "medium",
+      "due_date": "",
+      "approver": "",
+      "summary": "An encrypted laptop left in a taxi on Saturday (2027-01-16) was only reported by its owner on 2027-01-18, and IT locked it remotely that morning.",
+      "source_quote": "A laptop was left in a taxi on Saturday.",
+      "missing_info": "Asset ID and owner; what data and access the laptop held; whether the device received and applied the remote lock; evidence that encryption was enabled; whether it was powered on, asleep or unlocked when lost; any sign of sign-ins or activity since Saturday; whether credentials and sessions have been revoked; recovery efforts with the taxi company; why reporting was delayed."
+    },
+    "T08": {
+      "type": "evidence",
+      "control_area": "access_control",
+      "owner_team": "IT",
+      "severity": "low",
+      "due_date": "2027-01-27",
+      "approver": "",
+      "summary": "External auditors want a list of everyone who can approve payments by January 27, and Finance needs IT to confirm the system roles.",
+      "source_quote": "External auditors want the list of everyone who can approve payments",
+      "missing_info": "Which payment systems and as-of date or audit period the list must cover, and whether IT can confirm the system roles before January 27."
+    },
+    "T09": {
+      "type": "issue",
+      "control_area": "access_control",
+      "owner_team": "People",
+      "severity": "medium",
+      "due_date": "",
+      "approver": "",
+      "summary": "The exit checklist used by People does not mention returning security badges, a possible gap in offboarding.",
+      "source_quote": "exit checklist we use doesn't mention returning security badges",
+      "missing_info": "Whether badges are collected or deactivated through another process, who owns the checklist, and whether any leavers still have unreturned or active badges."
+    },
+    "T10": {
+      "type": "exception_request",
+      "control_area": "access_control",
+      "owner_team": "Security",
+      "severity": "medium",
+      "due_date": "",
+      "approver": "Sam",
+      "summary": "Infrastructure wants to keep the old admin password on test servers until the March rebuild, and says Sam has agreed.",
+      "source_quote": "keep the old admin password on the test servers until the rebuild in March",
+      "missing_info": "Sam's full name, role and authority to approve this exception, with written confirmation; the exact end date in March; which test servers are affected; why the password needs changing (e.g. exposure, shared use, departed staff or policy age); whether it is also used on production or other systems; who can reach the test servers; and any compensating controls."
+    }
+  }
+}
