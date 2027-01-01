@@ -21,9 +21,8 @@ All 30 messages are invented. No real company data is used.
 ## Why I built it
 
 At LionsBot International, I worked on an ISO 9001, 14001 and 45001 compliance program
-across 10 business functions. The part that was often unclear was ownership: who owned an
-item, who was responsible for making a change, and who had to approve it. Until those
-questions were answered, it was hard to set a date or collect evidence an auditor could check.
+across 10 business functions. A corrective action could be closed only when it had a named
+owner and proof.
 
 Security compliance depends on the same basics, but requests often arrive as informal
 messages. "Can we skip MFA until March?" is really a request for an exception, so it needs an
